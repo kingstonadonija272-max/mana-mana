@@ -1,0 +1,275 @@
+/* --- IMPORTATION DE LA POLICE POPPINS (Google Fonts) --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* --- STYLES GÉNÉRAUX & TYPOGRAPHIE --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+p {
+    font-size: 1.05rem;
+    color: #444;
+}
+
+/* --- TITRES --- */
+h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+    color: #ffffff;
+    background-color: #d9534f; /* Rouge moderne et doux */
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    text-align: center;
+    color: #2c3e50;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* --- IMAGES & MEDIA --- */
+img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.02);
+}
+
+.hero-img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    margin-bottom: 20px;
+}
+
+.media-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.media-grid > a {
+    display: block;
+}
+
+.media-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.media-card {
+    margin: 0;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.media-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.media-card figcaption {
+    padding: 12px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #555;
+    margin-top: auto;
+}
+
+/* --- PAGE DE RENSEIGNEMENTS (FONDS NOIR, ÉLÉMENTS CENTRÉS, LÉGENDE BLEUE) --- */
+.info-fieldset {
+    background-color: #121212; /* Noir élégant */
+    color: #ffffff;
+    border: 2px solid #333333;
+    border-radius: 12px;
+    padding: 30px 20px;
+    margin-top: 30px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.info-legend {
+    color: #007bff; /* Texte bleu */
+    font-size: 1.3rem;
+    font-weight: 700;
+    padding: 6px 18px;
+    border: 2px solid #007bff; /* Titre encadré en bleu */
+    border-radius: 8px;
+    background-color: #121212;
+    margin: 0 auto;
+    letter-spacing: 0.5px;
+}
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.radio-group {
+    margin-bottom: 10px;
+}
+
+.radio-options {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 5px;
+}
+
+.radio-label {
+    cursor: pointer;
+    font-size: 1.05rem;
+}
+
+.form-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 220px;
+}
+
+.form-field label,
+.radio-title {
+    color: #e0e0e0;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+}
+
+.form-field input {
+    font-family: 'Poppins', sans-serif;
+    padding: 10px 14px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    font-size: 0.95rem;
+    width: 100%;
+    max-width: 250px;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.form-field input:focus {
+    outline: none;
+    border-color: #007bff;
+    background-color: #2a2a2a;
+}
+
+.btn-submit {
+    font-family: 'Poppins', sans-serif;
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* --- LIENS DANS LA SECTION RENSEIGNEMENT --- */
+.contact-links {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.contact-links a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 10px 18px;
+    border-radius: 6px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.link-doc {
+    color: #00d4ff;
+    border: 1.5px solid #00d4ff;
+}
+
+.link-doc:hover {
+    background-color: rgba(0, 212, 255, 0.1);
+}
+
+.link-whatsapp {
+    color: #25d366;
+    border: 1.5px solid #25d366;
+}
+
+.link-whatsapp:hover {
+    background-color: rgba(37, 211, 102, 0.1);
+}
+
+/* --- PIED DE PAGE --- */
+.main-footer {
+    background-color: #0044cc;
+    color: white;
+    border: 2px solid #002b80;
+    border-radius: 8px;
+    padding: 0px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 40px;
+}
